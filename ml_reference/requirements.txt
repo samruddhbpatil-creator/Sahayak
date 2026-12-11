@@ -1,0 +1,9 @@
+numpy
+scikit-learn
+joblib
+pyyaml
+pyserial
+paho-mqtt
+pymongo
+pandas
+streamlit

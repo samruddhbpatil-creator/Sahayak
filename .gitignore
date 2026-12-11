@@ -1,0 +1,32 @@
+# Local credentials and certificate/private-key files
+.env
+.env.*
+!.env.example
+**/secrets.h
+**/secrets.local.h
+*.key
+*.pem
+*.p12
+*.pfx
+# Machine-specific dependencies and build artifacts
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+build/
+.pio/
+.vscode/
+.DS_Store
+Thumbs.db
+# Never push health logs or private recordings
+logs/
+*.log
+data/
+sample_data/
+recordings/
+*.csv
+*.jsonl
+*.sqlite*

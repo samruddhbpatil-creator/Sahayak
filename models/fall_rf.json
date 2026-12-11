@@ -1,0 +1,30 @@
+{
+  "feature_names": [
+    "imu_am_max",
+    "imu_am_min",
+    "imu_am_mean",
+    "imu_am_std",
+    "imu_am_range",
+    "imu_jerk_max",
+    "imu_freefall_min",
+    "imu_freefall_frac",
+    "imu_impact_frac",
+    "imu_post_std",
+    "imu_post_len",
+    "imu_has_post",
+    "imu_gm_max",
+    "imu_gm_mean",
+    "imu_gm_std",
+    "imu_tilt_change"
+  ],
+  "fs": 50,
+  "win": 100,
+  "step": 25,
+  "sensors": [
+    "imu"
+  ],
+  "original_sha256": "5b506c2987b1d685b67f7a9f5a9d052ede11a81b17c2fffbcba8fcebcdf038ae",
+  "npz_sha256": "f3fe831ae16a1f8f6f79272ef0a3e0cf9ffbbd97fb539b77ce73fb90117db4b5",
+  "trees": 300,
+  "source_sklearn": "1.3.1"
+}

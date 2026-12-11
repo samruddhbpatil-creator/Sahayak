@@ -1,0 +1,25 @@
+# SahayaK fall-detection config. Change this file, not the code, to adjust the pipeline.
+sampling_rate_hz: 50
+window_s: 2.0          # length of each analysis window
+step_s: 0.5            # how often a new prediction is made
+# Sensors in use. Each name must exist in features.EXTRACTORS.
+# To add e.g. heart rate later: write an extractor, register it, list it here.
+sensors:
+  - imu
+imu_channels: [ax, ay, az, gx, gy, gz]   # accel in g, gyro in deg/s
+alert:
+  threshold: 0.6       # fall probability needed for a window to count as "fall"
+  k_of_n: [2, 3]       # alert if 2 of the last 3 windows say fall
+  cooldown_s: 5
+serial:
+  port: COM5           # Linux/Mac example: /dev/ttyUSB0
+  baud: 115200
+mqtt:
+  broker: localhost
+  port: 1883
+  topic: sahayak/+/imu
+mongodb:
+  enabled: false
+  uri: mongodb://localhost:27017
+  db: sahayak
+  collection: fall_events
